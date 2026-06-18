@@ -1,0 +1,323 @@
+<resources>
+    <!-- Wspólne -->
+    <string name="app_name">WorkoutApp</string>
+    <string name="back">Wróć</string>
+    <string name="save_changes">ZAPISZ ZMIANY</string>
+
+    <!-- Wspólne - reusable components -->
+    <string name="edit">Edytuj</string>
+
+    <string name="sets">Serie</string>
+
+
+    <string name="search">Szukaj</string>
+    <string name="expand">Rozwiń</string>
+    <string name="add_exercise_to">Dodaj %s</string>
+    <string name="add_exercise_button">DODAJ ĆWICZENIE</string>
+    <string name="main_muscles_label">Główne Mięśnie:</string>
+    <string name="select_muscle_groups">Wybierz grupy mięśni...</string>
+    <string name="set_number">SERIA %d</string>
+    <string name="weight_label">CIĘŻAR</string>
+    <string name="reps_label">POWTÓRZENIA</string>
+    <string name="rest_label">ODPOCZYNEK</string>
+    <string name="weight_unit_format">%d kg</string>
+    <string name="sets_short_label">Serie</string>
+    <string name="weight_short_label">Ciężar</string>
+    <string name="rest_short_label">Odpoczynek</string>
+
+
+
+
+    <!-- ExerciseDetailScreen -->
+    <string name="exercise_title">Ćwiczenie</string>
+    <string name="exercise_photo_hint">Dotknij, aby dodać zdjęcie/gif</string>
+    <string name="exercise_name_label">Nazwa ćwiczenia</string>
+    <string name="exercise_name_placeholder">np. Martwy ciąg</string>
+    <string name="exercise_note_label">Opis / notatka</string>
+    <string name="exercise_note_placeholder">np. Trzymaj plecy proste...</string>
+    <string name="sets_title">Serie</string>
+    <string name="add_set">DODAJ SERIĘ</string>
+    <string name="delete_exercise">USUŃ ĆWICZENIE</string>
+    <string name="save_exercise">ZAPISZ ĆWICZENIE</string>
+    <string name="exercise_name_required">Nazwa ćwiczenia jest wymagana</string>
+    <string name="product_name_required">Nazwa produktu jest wymagana</string>
+
+    <!-- ExerciseSearchScreen -->
+    <string name="exercise_search_title">Wyszukiwanie ćwiczeń</string>
+    <string name="exercise_search_filter_custom">Własne</string>
+    <string name="exercise_search_placeholder">np. Przysiad, Wyciskanie</string>
+    <string name="exercise_search_empty_custom">Brak własnych ćwiczeń dla \"%s\"</string>
+    <string name="exercise_search_empty">Brak wyników dla \"%s\"</string>
+    <string name="exercise_search_custom_badge">WŁASNE</string>
+    <string name="add_custom_exercise">DODAJ WŁASNE ĆWICZENIE</string>
+
+    <!-- TemplateDetailScreen -->
+    <string name="template_detail_title">Przegląd szablonu</string>
+    <string name="template_name_label">Nazwa szablonu</string>
+    <string name="template_name_required">Nazwa jest wymagana</string>
+    <string name="template_description_label">Opis szablonu</string>
+    <string name="template_description_placeholder">np. Plan na masę, 3 dni w tygodniu...</string>
+    <string name="exercises_title">Ćwiczenia</string>
+    <string name="delete_template">USUŃ SZABLON</string>
+    <string name="save_template">ZAPISZ SZABLON</string>
+
+    <!-- TemplateListScreen -->
+    <string name="templates_title">Szablony</string>
+    <string name="templates_empty_title">Brak szablonów</string>
+    <string name="templates_empty_subtitle">Utwórz swój pierwszy plan treningowy.</string>
+    <string name="create_new">UTWÓRZ NOWY</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_language_label">Język aplikacji</string>
+    <string name="settings_language_pl">🇵🇱  Polski</string>
+    <string name="settings_language_en">🇬🇧  English</string>
+
+    <!-- BarcodeScannerScreen -->
+    <string name="scanner_title">Skaner</string>
+    <string name="scanner_no_permission">Brak uprawnień do kamery</string>
+    <string name="scanner_hint">Skieruj kamerę na kod kreskowy</string>
+    <string name="scanner_retry">SPRÓBUJ PONOWNIE</string>
+
+    <!-- FavoriteProductsScreen -->
+    <string name="library_title">Biblioteka</string>
+    <string name="library_tab_favorites">Ulubione</string>
+    <string name="library_tab_my_products">Moje produkty</string>
+    <string name="library_empty_favorites_emoji">🤍</string>
+    <string name="library_empty_my_products_emoji">📦</string>
+    <string name="library_empty_favorites">Brak ulubionych produktów</string>
+    <string name="library_empty_my_products">Brak własnych produktów</string>
+
+    <!-- ProductDetailScreen -->
+    <string name="product_detail_title_view">Szczegóły produktu</string>
+    <string name="product_detail_title_create">Dodaj produkt</string>
+    <string name="product_detail_delete">USUŃ PRODUKT</string>
+    <string name="product_detail_save">ZAPISZ PRODUKT</string>
+    <string name="product_detail_favorite">Ulubione</string>
+    <string name="nutrient_energy">ENERGIA</string>
+    <string name="nutrient_protein">BIAŁKO</string>
+    <string name="nutrient_fat">TŁUSZCZE</string>
+    <string name="nutrient_carbs">WĘGLOWODANY</string>
+
+    <!-- ProductDetailScreen – nutrient icons -->
+    <string name="nutrient_icon_energy">⚡</string>
+    <string name="nutrient_icon_protein">💪</string>
+    <string name="nutrient_icon_fat">🫙</string>
+    <string name="nutrient_icon_carbs">🌾</string>
+
+    <!-- AddMealSearchScreen -->
+    <string name="diet_title">Dieta</string>
+    <string name="diet_search_placeholder">Wyszukaj produkt (wpisz kod kreskowy)</string>
+    <string name="diet_scan_barcode">SKANUJ KOD KRESKOWY</string>
+    <string name="diet_library">BIBLIOTEKA</string>
+    <string name="diet_loading">Ładowanie…</string>
+    <string name="diet_no_results_for">Nie znaleziono wyników dla „%1$s”.</string>
+    <string name="diet_add_custom">DODAJ SWÓJ PRODUKT</string>
+
+    <!-- BottomNav -->
+    <string name="nav_templates_icon">📋</string>
+    <string name="nav_templates_label">Szablony</string>
+    <string name="nav_workout_icon">🏋️</string>
+    <string name="nav_workout_label">Trening</string>
+    <string name="nav_history_icon">📅</string>
+    <string name="nav_history_label">Historia</string>
+    <string name="nav_diet_icon">🍎</string>
+    <string name="nav_diet_label">Dieta</string>
+    <string name="nav_settings_icon">⚙️</string>
+    <string name="nav_settings_label">Ustawienia</string>
+
+    <!-- ActiveWorkoutScreen -->
+    <string name="active_workout_title">Aktywny trening</string>
+    <string name="exercise_info_description">Informacje o ćwiczeniu</string>
+    <string name="rest_phase_title">ODPOCZYNEK</string>
+    <string name="exercise_phase_title">WYKONANIE ĆWICZENIA</string>
+
+    <!-- MealDetailsScreen -->
+    <string name="meal_details_title">Co zjadłem</string>
+    <string name="meal_details_empty_emoji">🍽️</string>
+    <string name="meal_details_empty_text">Nic jeszcze nie zostało dodane</string>
+
+    <!-- SessionExerciseEditScreen -->
+    <string name="delete_exercise_description">Usuń ćwiczenie</string>
+
+    <!-- TemplateExercisesScreen -->
+    <string name="template_exercises_empty">Brak ćwiczeń w tym treningu</string>
+
+    <!-- WorkoutHistoryScreen -->
+    <string name="workout_history_title">Historia treningów</string>
+    <string name="view_workout_details_button">ZOBACZ SZCZEGÓŁY</string>
+    <string name="select_assign_workout_button">WYBIERZ I PRZYPISZ TRENING</string>
+    <string name="view_stats_button">OBEJRZYJ STATYSTYKI</string>
+
+    <!-- WorkoutDetailsScreen -->
+    <string name="workout_details_title">Szczegóły dnia</string>
+    <string name="delete_workout_button">USUŃ TRENING</string>
+    <string name="view_details_button">ZOBACZYĆ SZCZEGÓŁY</string>
+    <string name="start_workout_button">ROZPOCZĄĆ TRENING</string>
+    <string name="workout_start_date_restriction">Trening można rozpocząć tylko w dniu, na który jest zaplanowany</string>
+    <string name="nutrient_label_kcal">Kcal</string>
+    <string name="nutrient_label_protein">Prot.</string>
+    <string name="nutrient_label_fat">Fats</string>
+    <string name="nutrient_label_carbs">Carbs</string>
+    <string name="unit_kcal">kcal</string>
+    <string name="unit_grams">g</string>
+
+    <!-- WorkoutStatsScreen -->
+    <string name="stats_title">STATYSTYKI</string>
+    <string name="stats_date_range">Zakres: %1$s — %2$s</string>
+    <string name="stats_attendance_header">FREKWENCJA</string>
+    <string name="stats_distribution_time_header">ROZKŁAD &amp; CZAS</string>
+
+    <!-- Title -->
+
+
+    <!-- Nutrition targets -->
+    <string name="settings_macro_goal">Dzienny cel makroskładników</string>
+
+    <string name="settings_kcal_label">Kalorie (kcal)</string>
+    <string name="settings_protein_label">Białko (g)</string>
+    <string name="settings_fats_label">Tłuszcze (g)</string>
+    <string name="settings_carbs_label">Węglowodany (g)</string>
+
+    <!-- reusableContents/Section_2 -->
+    <string name="weight_label_colon">CIĘŻAR:</string>
+    <string name="reps_label_colon">POWTÓRZENIA:</string>
+    <string name="rest_label_colon">ODPOCZYNEK:</string>
+    <string name="details_title">Szczegóły</string>
+    <string name="close_description">Zamknij</string>
+    <string name="exercise_description_label">Opis ćwiczenia</string>
+    <string name="no_description">Brak opisu.</string>
+    <string name="edit_button">EDYTUJ</string>
+
+    <string name="save">Zapisz</string>
+    <string name="decrease_description">Minus</string>
+    <string name="increase_description">Plus</string>
+    <string name="pause_description">Pauza</string>
+    <string name="start_description">Start</string>
+    <string name="finished_label">Skończono</string>
+    <string name="exit_workout_dialog_title">Przerwać trening?</string>
+    <string name="exit_workout_dialog_message">Jeśli wyjdziesz, postęp obecnego treningu zostanie utracony. Czy na pewno chcesz opuścić ten ekran?</string>
+    <string name="end_workout_button">ZAKOŃCZ TRENING</string>
+    <string name="stay_button">ZOSTAŃ</string>
+    <string name="workout_success_title">Trening zakończony!</string>
+    <string name="workout_success_message">Twój trening zakończył się sukcesem i został pomyślnie zapisany w kalendarzu.</string>
+    <string name="ok_button">OK</string>
+
+    <!-- TrainingProgressCard -->
+    <string name="completed_workouts_title">ZREALIZOWANO TRENINGÓW</string>
+    <string name="all_workouts_count">Wszystkich treningów: %1$d</string>
+    <string name="completed_workouts_count">Zrealizowano treningów: %1$d</string>
+
+    <!-- MuscleGroupDistributionCard -->
+    <string name="muscle_group_distribution">ROZKŁAD GRUP MIĘŚNIOWYCH</string>
+
+    <!-- AverageTimeCard -->
+    <string name="average_training_time">ŚREDNI CZAS PROWADZENIA TRENINGU</string>
+    <string name="minutes_short">min</string>
+    <string name="seconds_short">s</string>
+    <string name="timer_icon_description">Stoper</string>
+
+    <!-- CompletedWorkoutCard -->
+    <string name="workout_set">Zestaw: %1$s</string>
+    <string name="workout_time">Czas: %1$s – %2$s</string>
+    <string name="workout_started">Rozpoczęto: %1$s</string>
+    <string name="workout_completed">ZREALIZOWANO</string>
+    <string name="workout_not_completed">NIEZREALIZOWANO</string>
+
+    <!-- Action buttons -->
+    <string name="choose_and_assign_workout">WYBIERZ I PRZYPISZ TRENING</string>
+    <string name="view_statistics">OBEJRZYJ STATYSTYKI</string>
+
+    <!-- Date dialogs -->
+    <string name="choose_date">Wybierz datę</string>
+    <string name="confirm">ZATWIERDŹ</string>
+    <string name="choose">Wybierz</string>
+
+    <!-- Date range -->
+    <string name="choose_data_range">WYBIERZ ZAKRES REPREZENTACJI DANYCH</string>
+    <string name="date_from">Data od:</string>
+    <string name="date_to">Data do:</string>
+    <string name="confirm_range">ZATWIERDŹ ZAKRES</string>
+
+    <!-- Template selection -->
+    <string name="choose_template">Wybierz szablon</string>
+    <string name="no_templates_available">Brak dostępnych szablonów.\nUtwórz je w sekcji Szablony.</string>
+    <string name="cancel">ANULUJ</string>
+
+    <!-- Nutrition -->
+    <string name="kcal">Kcal</string>
+    <string name="protein">Białko</string>
+    <string name="fat">Tłuszcze</string>
+    <string name="carbohydrates_short">Węgl.</string>
+
+    <!-- LoggedProductItemCard -->
+    <string name="delete">Usuń</string>
+    <string name="grams">Gramy</string>
+    <string name="grams_unit">g</string>
+
+    <!-- Preview texts -->
+    <string name="upper_body">GÓRA CIAŁA</string>
+    <string name="legs">NOGI</string>
+    <string name="cardio_training">TRENING CARDIO</string>
+    <string name="slower_tempo_note">Skupiłem się na wolniejszym tempie</string>
+
+    <!-- Muscle groups previews -->
+    <string name="chest">Klatka</string>
+
+    <string name="legs_group">Nogi</string>
+    <string name="arms">Ramiona</string>
+    <string name="abs">Brzuch</string>
+    <string name="shoulders">Barki</string>
+
+    <!-- Template previews -->
+    <string name="template_fbw">Trening FBW (Full Body Workout)</string>
+    <string name="template_ppl">Push / Pull / Legs</string>
+    <string name="template_chest_triceps">Klatka + Triceps</string>
+    <string name="template_cardio">Kardio 45 min</string>
+
+    <!-- ProductCard -->
+    <string name="add_product_description">Dodaj %1$s</string>
+
+    <!-- Editable product -->
+    <string name="product_name_placeholder">Nazwa produktu (np. Jabłko)</string>
+    <string name="product_description_placeholder">Krótki opis (np. Bogate w błonnik...)</string>
+
+    <!-- Nutrients -->
+    <string name="energy_label">ENERGIA</string>
+    <string name="protein_label">BIAŁKO</string>
+    <string name="fat_label">TŁUSZCZE</string>
+    <string name="carbohydrates_label">WĘGLOWODANY</string>
+
+    <!-- FavoriteProductItemCard -->
+    <string name="edit_product_description">Edytuj</string>
+    <string name="favorite_product_description">Ulubione</string>
+    <string name="add_description">Dodaj</string>
+
+    <!-- MealDatePickerDialog -->
+    <string name="ok">OK</string>
+
+
+    <string-array name="week_days_short">
+        <item>Pn</item>
+        <item>Wt</item>
+        <item>Śr</item>
+        <item>Czw</item>
+        <item>Pt</item>
+        <item>So</item>
+        <item>Nd</item>
+    </string-array>
+
+
+    <!-- Nazwa kanału powiadomień -->
+    <string name="notification_channel_name">Trening w trakcie</string>
+    <string name="notification_channel_description">Pokazuje postęp aktywnego treningu</string>
+
+    <!-- Statusy powiadomień -->
+    <string name="notification_rest">Odpoczynek</string>
+    <string name="notification_rest_with_time">Odpoczynek — pozostało %d s</string>
+    <string name="notification_exercising">Wykonanie ćwiczenia</string>
+    <string name="notification_workout_in_progress">Trening w trakcie</string>
+
+
+
+</resources>
